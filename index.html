@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101418" />
+    <title>MotoMod Guide</title>
+    <meta name="description" content="Track motorcycle modifications and review common supporting items before installation." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css?v=responsive-1" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <button class="brand" data-route="dashboard" aria-label="Go to dashboard">
+          <span class="brand-mark">MG</span>
+          <span>
+            <strong>MotoMod Guide</strong>
+            <small>Build planner</small>
+          </span>
+        </button>
+        <nav class="side-nav">
+          <button data-route="dashboard" class="nav-link active">Dashboard</button>
+          <button data-route="vehicles" class="nav-link">My Vehicles</button>
+          <button data-route="add-mod" class="nav-link">Add Mod</button>
+          <button data-route="library" class="nav-link">Mod Library</button>
+          <button data-route="summary" class="nav-link">Build Summary</button>
+          <button data-route="settings" class="nav-link">Settings</button>
+        </nav>
+        <div class="sidebar-panel">
+          <span class="eyebrow">Garage status</span>
+          <strong id="garage-score">2 bikes monitored</strong>
+          <p>Recommendations use broad fitment logic. Verify compatibility before ordering parts.</p>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Track your bikes. Plan your mods.</p>
+            <h1 id="view-title">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn" data-route="vehicles">My Vehicles</button>
+            <button class="primary-btn" data-route="vehicle-form">Add Vehicle</button>
+          </div>
+        </header>
+
+        <section id="app" class="content" aria-live="polite"></section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Mobile navigation">
+        <button data-route="dashboard" class="mobile-link active">Home</button>
+        <button data-route="vehicles" class="mobile-link">Vehicles</button>
+        <button data-route="add-mod" class="mobile-link">Add Mod</button>
+        <button data-route="summary" class="mobile-link">Summary</button>
+      </nav>
+    </div>
+
+    <script src="app.js?v=responsive-1"></script>
+  </body>
+</html>
